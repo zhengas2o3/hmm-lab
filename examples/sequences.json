@@ -1,0 +1,36 @@
+{
+  "sequences": [
+    [
+      "Heads",
+      "Heads",
+      "Tails",
+      "Heads",
+      "Heads",
+      "Heads",
+      "Heads",
+      "Tails"
+    ],
+    [
+      "Tails",
+      "Heads",
+      "Tails",
+      "Tails",
+      "Heads",
+      "Tails",
+      "Heads",
+      "Tails"
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  ]
+}
